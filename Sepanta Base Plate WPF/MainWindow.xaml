@@ -130,7 +130,7 @@
                         <TextBlock Grid.Column="0" Grid.Row="0" Text="fc=" FontSize="14" VerticalAlignment="Center" Margin="5" />
                         <TextBlock Grid.Column="0" Grid.Row="1" Text="h=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                         <TextBlock Grid.Column="0" Grid.Row="2" Text="C=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
-                        
+
                         <ComboBox Grid.Column="1" Grid.Row="0" x:Name="comboFc" Width="50" FontSize="14" VerticalAlignment="Center" Margin="5">
                             <ComboBoxItem Content="25"/>
                             <ComboBoxItem Content="30"/>
@@ -166,12 +166,9 @@
 
                     <Grid>
 
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*"/>
-                            <ColumnDefinition Width="*"/>
-                        </Grid.ColumnDefinitions>
-
                         <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
                             <RowDefinition Height="Auto"/>
                             <RowDefinition Height="Auto"/>
                             <RowDefinition Height="Auto"/>
@@ -187,12 +184,13 @@
                         </Grid.RowDefinitions>
 
                         <Grid Grid.Column="0" Grid.Row="0">
-                            
+
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="90"/>
                                 <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="Auto"/>
                             </Grid.ColumnDefinitions>
-                            
+
                             <TextBlock Grid.Column="0" Text="Steel Type:" FontSize="14" 
                                        VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5"/>
                             <ComboBox  Grid.Column="1" Name="comboSteel" Width="100" FontSize="14" VerticalAlignment="Center" Margin="5">
@@ -200,6 +198,8 @@
                                 <ComboBoxItem Content="ST44"/>
                                 <ComboBoxItem Content="ST52"/>
                             </ComboBox>
+                            <TextBlock Grid.Column="2" Text=":فولاد صفحه ستون" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
+                            
                         </Grid>
 
                         <Grid Grid.Column="0" Grid.Row="1">
@@ -208,11 +208,14 @@
                                 <ColumnDefinition Width="30"/>
                                 <ColumnDefinition Width="Auto"/>
                                 <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
                             <TextBlock Grid.Column="0" Text="B=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBox x:Name="txtLength" Grid.Column="1" Width="50" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBlock Grid.Column="2" Text="cm" FontSize="14" VerticalAlignment="Center" Margin="5"/>
+                            <TextBlock Grid.Column="3" Text=":طول صفحه ستون" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
+
 
                         </Grid>
 
@@ -222,11 +225,13 @@
                                 <ColumnDefinition Width="30"/>
                                 <ColumnDefinition Width="Auto"/>
                                 <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
                             <TextBlock Grid.Column="0" Text="D=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBox x:Name="txtWidth" Grid.Column="1" Width="50" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBlock Grid.Column="2" Text="cm" FontSize="14" VerticalAlignment="Center" Margin="5"/>
+                            <TextBlock Grid.Column="3" Text=":عرض صفحه ستون" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
 
                         </Grid>
 
@@ -236,11 +241,13 @@
                                 <ColumnDefinition Width="30"/>
                                 <ColumnDefinition Width="Auto"/>
                                 <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
                             <TextBlock Grid.Column="0" Text="ex=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBox x:Name="txtEx" Grid.Column="1" Width="50" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBlock Grid.Column="2" Text="cm" FontSize="14" VerticalAlignment="Center" Margin="5"/>
+                            <TextBlock Grid.Column="3" Text=":xخروج از محوریت در راستای" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
 
                         </Grid>
 
@@ -250,18 +257,26 @@
                                 <ColumnDefinition Width="30"/>
                                 <ColumnDefinition Width="Auto"/>
                                 <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
                             <TextBlock Grid.Column="0"  Text="ey=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBox x:Name="txtEy" Grid.Column="1"  Width="50" FontSize="14" VerticalAlignment="Center" Margin="5"/>
-                            <TextBlock Grid.Column="2"  Text="cm" FontSize="14" VerticalAlignment="Center" Margin="5"/>
+                            <TextBlock Grid.Column="2" Text="cm" FontSize="14" VerticalAlignment="Center" Margin="5"/>
+                            <TextBlock Grid.Column="3" Text=":yخروج از محوریت در راستای" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
+
                         </Grid>
 
                         <Grid Grid.Column="0" Grid.Row="5">
+                            <Separator Margin="0, 10, 0, 10" Background="Gray"/>
+                        </Grid>
+
+                        <Grid Grid.Column="0" Grid.Row="6">
 
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="90"/>
                                 <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
                             <TextBlock Grid.Column="0" Text="Anchor Type:" FontSize="14" 
@@ -272,13 +287,15 @@
                                 <ComboBoxItem Content="4T24"/>
                                 <ComboBoxItem Content="4T28"/>
                             </ComboBox>
+                            <TextBlock Grid.Column="2" Text=":فولاد انکربولت" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
 
                         </Grid>
 
-                        <Grid Grid.Column="0" Grid.Row="6">
+                        <Grid Grid.Column="0" Grid.Row="7">
 
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="30"/>
+                                <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
@@ -287,18 +304,7 @@
                                       VerticalAlignment="Center" HorizontalAlignment="Left" Margin="5">
                                 <ComboBoxItem Content="16"/>
                             </ComboBox>
-                        </Grid>
-
-                        <Grid Grid.Column="0" Grid.Row="7">
-
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="30"/>
-                                <ColumnDefinition Width="*"/>
-                            </Grid.ColumnDefinitions>
-
-                            <TextBlock Grid.Column="0" Text="m=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
-                            <xctk:IntegerUpDown x:Name="numericUpDownM" Grid.Column="1" Minimum="2" Maximum="100" Value="2" Width="50" TextAlignment="Center"
-                                                HorizontalAlignment="Left" Margin="5"/>
+                            <TextBlock Grid.Column="2" Text=":قطر انکربولت" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
 
                         </Grid>
 
@@ -307,11 +313,14 @@
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="30"/>
                                 <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
-                            <TextBlock Grid.Column="0" Text="n=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
-                            <xctk:IntegerUpDown x:Name="numericUpDownN" Grid.Column="1" Minimum="2" Maximum="100" Value="2" Width="50" TextAlignment="Center"
+                            <TextBlock Grid.Column="0" Text="m=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
+                            <xctk:IntegerUpDown x:Name="numericUpDownM" Grid.Column="1" Minimum="2" Maximum="100" Value="2" Width="50" TextAlignment="Center"
                                                 HorizontalAlignment="Left" Margin="5"/>
+                            
+                            <TextBlock Grid.Column="2" Text=":xتعداد انکربولت در راستای" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
 
                         </Grid>
 
@@ -319,20 +328,43 @@
 
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="30"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <TextBlock Grid.Column="0" Text="n=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
+                            <xctk:IntegerUpDown x:Name="numericUpDownN" Grid.Column="1" Minimum="2" Maximum="100" Value="2" Width="50" TextAlignment="Center"
+                                                HorizontalAlignment="Left" Margin="5"/>
+
+                            <TextBlock Grid.Column="2" Text=":yتعداد انکربولت در راستای" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
+
+                        </Grid>
+
+                        <Grid Grid.Column="0" Grid.Row="11">
+                            <Separator Margin="0, 10, 0, 10" Background="Gray"/>
+                        </Grid>
+
+                        <Grid Grid.Column="0" Grid.Row="10">
+
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="30"/>
                                 <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
                             <TextBlock Grid.Column="0" Text="d=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBox x:Name="txtd" Grid.Column="1"  Width="50" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBlock Grid.Column="2" Text="cm" FontSize="14" VerticalAlignment="Center" Margin="5"/>
+                            <TextBlock Grid.Column="3" Text=":فاصله سوراخ از لبه ورق" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
 
                         </Grid>
 
-                        <Grid Grid.Column="0" Grid.Row="10">
+                        <Grid Grid.Column="0" Grid.Row="12">
 
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="90"/>
+                                <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
@@ -344,14 +376,17 @@
                                 <ComboBoxItem Content="20"/>
                                 <ComboBoxItem Content="25"/>
                             </ComboBox>
+                            <TextBlock Grid.Column="2" Text=":نبشی اتصال" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
+
 
                         </Grid>
 
-                        <Grid Grid.Column="0" Grid.Row="11">
+                        <Grid Grid.Column="0" Grid.Row="13">
 
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="30"/>
                                 <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
@@ -359,32 +394,22 @@
 
                         </Grid>
 
-                        <Grid Grid.Column="0" Grid.Row="12">
+                        <Grid Grid.Column="0" Grid.Row="14">
 
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="30"/>
                                 <ColumnDefinition Width="Auto"/>
+                                <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
                             <TextBlock Text="L=" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBox x:Name="textBox1" Grid.Column="1"  Width="50" FontSize="14" VerticalAlignment="Center" Margin="5"/>
                             <TextBlock Grid.Column="2" Text="cm" FontSize="14" VerticalAlignment="Center" Margin="5"/>
+                            <TextBlock Grid.Column="3" Text=":طول نبشی" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
 
                         </Grid>
 
-                        <TextBlock Grid.Column="1" Grid.Row="0" Text=":فولاد صفحه ستون" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="1" Text=":طول صفحه ستون" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="2" Text=":عرض صفحه ستون" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="3" Text=":xخروج از محوریت در راستای" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="4" Text=":yخروج از محوریت در راستای" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="5" Text=":فولاد انکربولت" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="6" Text=":قطر انکربولت" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="7" Text=":xتعداد انکربولت در راستای" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="8" Text=":yتعداد انکربولت در راستای" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="9" Text=":فاصله سوراخ از لبه ورق" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="10" Text=":نبشی اتصال" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
-                        <TextBlock Grid.Column="1" Grid.Row="11" Text=":طول نبشی" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" Margin="5"/>
 
                     </Grid>
 
